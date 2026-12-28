@@ -1,10 +1,9 @@
 from markitdown import MarkItDown;
 from pathlib import Path;
-from Document_class import Document;
 
 class Document :
 
-    def __init__(self, name, text): 
+    def __init__(self, name= "", text =""): 
         self.name : str;
         self.text : str = "";                   # will hold translated file to text format for analysing
         self.image_path : Path | None = None;   # takes a file name to the document to be analyzed
